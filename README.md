@@ -15,7 +15,7 @@
 
 Soy Dani, desarrollador web full-stack junior de La Llagosta (Barcelona), titulado en **Desarrollo de Aplicaciones Web (DAW)**. Construyo aplicaciones web completas, del frontend al backend, y me gusta llevar los proyectos hasta producción: registro, base de datos, despliegue y usuarios reales.
 
-Trabajo a diario con herramientas de IA para programar (Claude Code, Copilot, Cursor) revisando siempre el código que generan. Ahora mismo estoy desarrollando **PlaySport** y buscando mi primera oportunidad como desarrollador en Barcelona o en remoto.
+Trabajo a diario con herramientas de IA para programar (Muse, ChatGPT, Copilot, Claude, Gemini) revisando siempre el código que generan. Ahora mismo estoy desarrollando **PlaySport** y buscando mi primera oportunidad como desarrollador en Barcelona o en remoto.
 
 > Español y catalán nativos · English (basic)
 
